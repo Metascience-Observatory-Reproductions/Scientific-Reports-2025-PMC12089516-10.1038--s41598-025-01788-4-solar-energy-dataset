@@ -46,6 +46,8 @@ that random numbers were used to build any dataset.
 ## Finding
 
 ```python
+import numpy as np
+
 np.random.seed(42)
 irradiance   = np.clip(np.random.normal(600, 200, 366), 200, 1100)   # stream draws    0-365
 temperature  = np.clip(np.random.normal(30, 5, 366),   None, 45)     # stream draws  366-731
